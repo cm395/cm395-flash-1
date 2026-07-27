@@ -1,0 +1,24 @@
+:root{
+  --bg:#f6f5f1;--panel:#eceae4;--card:#fff;--text:#171714;--muted:#77756e;
+  --border:#dcd9d0;--accent:#22221f;--shadow:0 12px 35px rgba(0,0,0,.07)
+}
+body.dark{
+  --bg:#151514;--panel:#1d1d1b;--card:#222220;--text:#f2f1ec;--muted:#99978f;
+  --border:#353530;--accent:#f0efe9;--shadow:0 12px 35px rgba(0,0,0,.22)
+}
+*{box-sizing:border-box} body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--text);display:flex;height:100vh}
+button,textarea{font:inherit}.sidebar{width:255px;background:var(--panel);border-right:1px solid var(--border);padding:22px 14px;display:flex;flex-direction:column}
+.brand{display:flex;gap:11px;align-items:center;padding:3px 8px 22px}.brand div{display:flex;flex-direction:column}.brand small{color:var(--muted);font-size:11px;letter-spacing:.08em}
+.logo,.hero-logo{display:grid;place-items:center;background:var(--accent);color:var(--bg);font-weight:800;border-radius:10px}.logo{width:37px;height:37px;font-size:12px}.hero-logo{width:52px;height:52px;margin:auto;border-radius:14px}
+.new-chat{border:1px solid var(--border);background:var(--card);color:var(--text);padding:11px 13px;text-align:left;border-radius:10px;cursor:pointer;box-shadow:0 1px 2px rgba(0,0,0,.03)}
+.side-label{font-size:10px;color:var(--muted);letter-spacing:.12em;margin:25px 8px 10px}.history{overflow:auto}.history button{width:100%;border:0;background:transparent;color:var(--text);text-align:left;padding:10px;border-radius:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer}.history button:hover{background:var(--card)}
+.sidebar-bottom{margin-top:auto;border-top:1px solid var(--border);padding:16px 8px 2px;font-size:12px;color:var(--muted)}.sidebar-bottom span{float:right}
+main{flex:1;min-width:0;display:flex;flex-direction:column}header{height:64px;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;padding:0 24px;background:color-mix(in srgb,var(--bg) 92%,transparent)}
+.badge{font-size:9px;border:1px solid var(--border);border-radius:20px;padding:4px 7px;margin-left:9px;color:var(--muted);letter-spacing:.08em}.icon-btn,.menu{border:0;background:transparent;color:var(--text);cursor:pointer;font-size:18px}.menu{display:none}
+.chat{flex:1;overflow:auto;padding:35px 20px 150px}.welcome{max-width:760px;margin:13vh auto 0;text-align:center}.welcome h1{font-family:Georgia,serif;font-size:38px;font-weight:500;margin:18px 0 7px}.welcome p{color:var(--muted);margin-bottom:34px}
+.suggestions{display:grid;grid-template-columns:1fr 1fr;gap:10px}.suggestions button{padding:16px;border:1px solid var(--border);border-radius:12px;background:var(--card);color:var(--text);text-align:left;cursor:pointer}.suggestions button:hover{transform:translateY(-1px);box-shadow:var(--shadow)}
+#messages{max-width:800px;margin:auto}.message{margin:24px 0;line-height:1.65;white-space:pre-wrap}.message.user{display:flex;justify-content:flex-end}.message.user .bubble{max-width:78%;background:var(--accent);color:var(--bg);padding:11px 15px;border-radius:16px 16px 4px 16px}.assistant-head{font-size:11px;font-weight:700;letter-spacing:.08em;color:var(--muted);margin-bottom:7px}.assistant .bubble{padding-right:20px}
+.composer-wrap{position:fixed;bottom:0;left:255px;right:0;padding:18px 20px 12px;background:linear-gradient(transparent,var(--bg) 30%)}.composer{max-width:800px;margin:auto;background:var(--card);border:1px solid var(--border);border-radius:17px;padding:10px 10px 10px 16px;display:flex;align-items:flex-end;box-shadow:var(--shadow)}
+textarea{resize:none;max-height:150px;flex:1;border:0;outline:0;background:transparent;color:var(--text);padding:7px 0}.composer button{width:38px;height:38px;border:0;border-radius:11px;background:var(--accent);color:var(--bg);cursor:pointer;font-size:20px}.notice{text-align:center;color:var(--muted);font-size:10px;margin-top:7px}
+.typing{color:var(--muted);font-style:italic}
+@media(max-width:720px){.sidebar{position:fixed;z-index:5;height:100%;transform:translateX(-100%);transition:.25s}.sidebar.open{transform:translateX(0)}.menu{display:block}.composer-wrap{left:0}.chat{padding-left:16px;padding-right:16px}.suggestions{grid-template-columns:1fr}.welcome{margin-top:7vh}.welcome h1{font-size:31px}header{padding:0 15px}}
